@@ -15,7 +15,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?logo=javascript)
 ![Python](https://img.shields.io/badge/Python-blue?logo=python)
 ![HTML](https://img.shields.io/badge/HTML5-orange?logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-blue?logo=css3)
+![CSS](https://img.shields.io/badge/CSS-blue?logo=css3)
 ![Git](https://img.shields.io/badge/Git-black?logo=git)
 
 
