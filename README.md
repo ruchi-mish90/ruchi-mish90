@@ -19,9 +19,6 @@
 ![Git](https://img.shields.io/badge/Git-black?logo=git)
 
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ruchi-mish90&show_icons=true&theme=tokyonight)
-
 ## 🌐 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/linkedin.com/in/ruchi-mishra-195697381)
 [![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:officialruchimish@gmail.com)
